@@ -1,5 +1,5 @@
 {% set name = "portalocker" %}
-{% set version = "4.4.2" %}
+{% set version = "4.5.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 7ac85bb2aa3c7873bf2ac72586fc6154afa4671ac786994a16617a6b7ccb3e5e
+  sha256: 80a98b111507da89685729816248e2d52e29fa78fd2523ae1b64b55817690fce
 
 build:
   number: 0
